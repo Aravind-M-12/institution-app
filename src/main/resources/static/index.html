@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Institution API</title>
+    <style>
+        body { font-family: system-ui, sans-serif; max-width: 720px; margin: 48px auto; padding: 0 16px; line-height: 1.6; color: #1f2937; }
+        code { background: #f3f4f6; padding: 2px 6px; border-radius: 4px; }
+        pre { background: #f3f4f6; padding: 12px; border-radius: 6px; overflow-x: auto; }
+    </style>
+</head>
+<body>
+    <h1>Institution Multi-Tenant API is Running</h1>
+    <p>Available REST endpoints:</p>
+    <ul>
+        <li><code>GET /api/institutions</code> &mdash; List institutions</li>
+        <li><code>POST /api/institutions</code> &mdash; Create an institution</li>
+        <li><code>GET /api/courses</code> (header <code>X-Institution-Id</code>) &mdash; List courses/batches for your institution</li>
+        <li><code>GET /api/courses/{id}</code> (header <code>X-Institution-Id</code>) &mdash; Get a course (returns <code>404</code> if it belongs to another institution)</li>
+        <li><code>POST /api/courses</code> (header <code>X-Institution-Id</code>) &mdash; Create a course/batch</li>
+        <li><code>GET /api/staff-roles</code> (header <code>X-Institution-Id</code>) &mdash; List staff roles for your institution</li>
+        <li><code>GET /api/staff-roles/{id}</code> (header <code>X-Institution-Id</code>) &mdash; Get a staff role (returns <code>404</code> if it belongs to another institution)</li>
+        <li><code>POST /api/staff-roles</code> (header <code>X-Institution-Id</code>) &mdash; Create a staff role</li>
+    </ul>
+</body>
+</html>
